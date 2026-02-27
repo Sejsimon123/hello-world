@@ -1,3 +1,4 @@
 # hello-world
-este repositorio se creo con el fin de practicar el flujo github
-Hola, mi nombre es Simon Echeverri Jaramillo
+idea de proyecto:
+Desarrollar un sistema orientado a objetos que permita gestionar un gimnasio, incluyendo:
+usuarios, entrenadores, planes de entrenamiento, rutinas, inscripciones y seguimiento de progreso.+-
