@@ -1,2 +1,3 @@
 # hello-world
-este repositorio es para practicar el flujo de GitHub
+este repositorio se creo con el fin de practicar el flujo github
+Hola, mi nombre es Simon Echeverri Jaramillo
